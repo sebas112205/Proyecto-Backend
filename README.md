@@ -1,12 +1,12 @@
-# 🏠 DrivePoint API - Sistema de Gestión de Propiedades (Real Estate)
+# 🏠 NexusProp API - Sistema de Gestión de Propiedades (Real Estate)
 
 ¡Bienvenido a **NexusProp API**! Una solución backend robusta, escalable y segura para la administración, venta y arrendamiento de bienes raíces. Este proyecto ha sido construido utilizando una arquitectura por capas en **Node.js** con **Express**, persistencia en **PostgreSQL** mediante el ORM **Prisma**, y validaciones estrictas con **Zod**.
 
 ---
 
 ## 👥 Integrantes y Colaboración
-* **Integrante 1:** [Tu Nombre / @tu_usuario_github]
-* **Integrante 2:** [Nombre de tu Pareja / @su_usuario_github]
+* **Integrante 1:** [Sebastian Valencia / sebas112205]
+* **Integrante 2:** [Diego Sanabria/ dgsanabria]
 
 *Nota: El trabajo colaborativo y la división de tareas se encuentra respaldado por el historial de commits en este repositorio.*
 
